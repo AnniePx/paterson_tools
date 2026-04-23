@@ -1,0 +1,24 @@
+
+header {
+    background: rgba(255, 0, 0, 0.12);
+}
+
+nav {
+    background: rgba(255, 255, 0, 0.18);
+}
+
+main {
+    background: rgba(0, 128, 255, 0.08);
+}
+
+.main-content {
+    background: rgba(0, 255, 0, 0.10);
+}
+
+.sidebar {
+    background: rgba(128, 0, 255, 0.10);
+}
+
+footer {
+    outline: 4px solid rgba(255, 128, 0, 0.55);
+}

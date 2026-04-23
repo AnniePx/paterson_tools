@@ -1,0 +1,69 @@
+/* =========================================================
+   Lightweight Unsemantic-style grid for the template.
+   This is not the full library; it only includes the classes
+   used by the recreated tutorial page.
+   ========================================================= */
+
+.grid-container::before,
+.grid-container::after,
+.clearfix::before,
+.clearfix::after {
+    content: "";
+    display: table;
+}
+
+.grid-container::after,
+.clearfix::after {
+    clear: both;
+}
+
+.grid-container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.mobile-grid-100,
+.tablet-grid-30,
+.tablet-grid-70,
+.grid-25,
+.grid-75 {
+    position: relative;
+    min-height: 1px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+@media (max-width: 767px) {
+    .mobile-grid-100 {
+        width: 100%;
+        float: left;
+        clear: both;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .tablet-grid-70 {
+        width: 70%;
+        float: left;
+    }
+
+    .tablet-grid-30 {
+        width: 30%;
+        float: left;
+    }
+}
+
+@media (min-width: 1025px) {
+    .grid-75 {
+        width: 75%;
+        float: left;
+    }
+
+    .grid-25 {
+        width: 25%;
+        float: left;
+    }
+}
