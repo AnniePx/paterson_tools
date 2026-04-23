@@ -1,6 +1,6 @@
 <?php
-session_start();
-session_destroy();
-header("Location: login.php");
-exit();
+session_start();	
+session_destroy();	//destroy session and log user out)
+header("Location: login.php");	//return to login
+exit();	
 ?>

@@ -9,3 +9,5 @@
 
 </body>
 </html>
+
+<!-- footer template for all pages -->
