@@ -1,10 +1,8 @@
-/* =========================================================
-   Main stylesheet for the Paterson Tools site
-   ========================================================= */
+/* Main Style sheet for Paterson Tools */
 
-/* ---------- Base page ---------- */
+/* Base */
 html {
-    box-sizing: border-box;
+    box-sizing: border-box; 
 }
 
 *,
@@ -42,7 +40,7 @@ header {
     background: #ffffff;
 }
 
-/* ---------- Logo Text banner ---------- */
+/* Where the banner will go */
 .pt-brand {
     display: flex;
     flex-direction: column;
@@ -71,7 +69,7 @@ header {
     line-height: 1;
 }
 
-/* ---------- Navigation ---------- */
+/* -Navigration bar */
 nav {
     border-top: 1px solid #ececec;
     border-bottom: 1px solid #ececec;
@@ -103,7 +101,7 @@ nav a:focus {
     color: #5b1f78;
 }
 
-/* ---------- Main layout ---------- */
+/* Main Layout */
 .content-row {
     padding-top: 0;
     padding-bottom: 0;
@@ -141,7 +139,7 @@ nav a:focus {
     margin-bottom: 8px;
 }
 
-/* ---------- Forms ---------- */
+/* Forms - May not be used*/
 form {
     margin-top: 10px;
 }
@@ -210,7 +208,7 @@ input[type="button"]:focus {
     background: #5b1f78;
 }
 
-/* ---------- Tables ---------- */
+/* Tables style */
 table {
     width: 100%;
     margin-top: 18px;
@@ -237,7 +235,7 @@ tr:nth-child(even) {
     background: #fafafa;
 }
 
-/* ---------- Messages ---------- */
+/* Error Messages etc */
 .message-error {
     color: #b00020;
     font-weight: bold;
@@ -248,7 +246,7 @@ tr:nth-child(even) {
     font-weight: bold;
 }
 
-/* ---------- Footer ---------- */
+/* Footer */
 footer {
     background: #333333;
     color: #d7d7d7;
@@ -261,14 +259,14 @@ footer p {
     font-size: 0.95rem;
 }
 
-/* ---------- Helpers ---------- */
+/* Other helpers */
 .clearfix::after {
     content: "";
     display: table;
     clear: both;
 }
 
-/* ---------- Responsive ---------- */
+/* Reponsive */
 @media (max-width: 1024px) {
     nav a {
         padding: 10px 12px;
